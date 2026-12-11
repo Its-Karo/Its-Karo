@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-rezazadeh-1614b7272/"><img src="assets/l-linkedin.svg" height="46" alt="LinkedIn"></a>
-  <a href="https://karo-02.github.io"><img src="assets/l-site.svg" height="46" alt="Website"></a>
+  <a href="https://Its-Karo.github.io"><img src="assets/l-site.svg" height="46" alt="Website"></a>
   <a href="mailto:itskaro.dev@gmail.com"><img src="assets/l-email.svg" height="46" alt="Email"></a>
   <a href="https://github.com/Karo-02/Karo-02/blob/main/assets/Ali-Rezazadeh-Resume.pdf"><img src="assets/l-resume.svg" height="46" alt="Resume (PDF)"></a>
 </p>
