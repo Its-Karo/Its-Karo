@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ali-rezazadeh-1614b7272/"><img src="assets/l-linkedin.svg" height="46" alt="LinkedIn"></a>
+  <a href="https://karo-02.github.io"><img src="assets/l-site.svg" height="46" alt="Website"></a>
   <a href="mailto:itskaro.dev@gmail.com"><img src="assets/l-email.svg" height="46" alt="Email"></a>
   <a href="https://github.com/Karo-02/Karo-02/blob/main/assets/Ali-Rezazadeh-Resume.pdf"><img src="assets/l-resume.svg" height="46" alt="Resume (PDF)"></a>
 </p>
@@ -52,6 +53,6 @@
 - **Telesk Studio** at Hummin Robotic, co-founder and tech lead, since July 2026. Block-based programming for hardware boards, built on the Scratch core. Connects over Bluetooth, USB serial and WebSocket. I lead a team of two and wrote the connection layer and the C++ firmware. Entering sales.
 - **Strongest:** PHP, C#, ASP.NET Core, C++, MySQL, Linux, Bash, Git. **Working knowledge:** Docker, Node.js, JavaScript, React, C.
 - **Recognition (Anatomyar team):** Commended Achievement, 2nd National E-Learning Award, UNESCO Chair on E-Learning (2025); 1st Bu-Ali Sina National Festival of Ideas and Inventions (2024); Top selected, 2nd Seraj National Inventions Festival (2017 to 2018).
-- Open to backend and tech-lead roles, study abroad and remote work. [LinkedIn](https://www.linkedin.com/in/ali-rezazadeh-1614b7272/) · itskaro.dev@gmail.com
+- Open to backend and tech-lead roles, study abroad and remote work. [Website](https://karo-02.github.io) · [LinkedIn](https://www.linkedin.com/in/ali-rezazadeh-1614b7272/) · itskaro.dev@gmail.com
 
 </details>
