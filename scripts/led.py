@@ -5,7 +5,7 @@ A scan line sweeps across the year; every day with contributions lights up as
 it passes, and a weekly signal trace is drawn underneath. Output is one
 self-contained SVG, so GitHub can show it with an <img> tag.
 
-    python3 scripts/led.py --user Karo-02 --out dist/activity-led.svg
+    python3 scripts/led.py --user Its-Karo --out dist/activity-led.svg
     python3 scripts/led.py --sample --out preview.svg      # fake data, for design checks
 """
 import argparse, datetime as dt, html, math, os, random, re, sys, urllib.request
